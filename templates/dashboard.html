@@ -1,0 +1,34 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="container">
+
+<h2>Dashboard</h2>
+
+<form action="/submit" method="POST" enctype="multipart/form-data">
+
+<input name="title" placeholder="Report Title">
+
+<textarea name="content" placeholder="Paste vulnerability"></textarea>
+
+<input type="file" name="file">
+
+<button>Generate Report</button>
+
+</form>
+
+<hr>
+
+<h3>Your Reports</h3>
+
+{% for r in reports %}
+<div class="card">
+<h4>{{ r[1] }}</h4>
+</div>
+{% endfor %}
+
+<br>
+<a href="/download">Download Portfolio</a>
+<br><br>
+<a href="/logout">Logout</a>
+
+</div>

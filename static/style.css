@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #0d1117, #020407);
+    font-family: 'Courier New', monospace;
+    color: #00ff9c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main box */
+.container {
+    width: 400px;
+    background: rgba(22, 27, 34, 0.9);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00ff9c;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #00ff9c;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #58a6ff;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    background: #0d1117;
+    border: 1px solid #00ff9c;
+    border-radius: 5px;
+    color: #00ff9c;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: linear-gradient(90deg, #00ff9c, #00cc7a);
+    border: none;
+    border-radius: 5px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00cc7a;
+}
+
+/* Cards */
+.card {
+    border: 1px solid #00ff9c;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background: #0d1117;
+}
+
+/* Links */
+a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
